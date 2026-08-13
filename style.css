@@ -1,0 +1,835 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: #fff7fa;
+    color: #542536;
+    overflow-x: hidden;
+}
+
+
+/* =========================
+   PORTADA
+========================= */
+
+.portada {
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    position: relative;
+
+    overflow: hidden;
+
+    padding: 30px;
+
+    background:
+        radial-gradient(
+            circle at 20% 20%,
+            rgba(255,255,255,.5),
+            transparent 25%
+        ),
+        radial-gradient(
+            circle at 80% 80%,
+            rgba(255,255,255,.35),
+            transparent 30%
+        ),
+        linear-gradient(
+            135deg,
+            #ffb5ca,
+            #ed759c,
+            #c94e7c
+        );
+}
+
+
+.contenido-portada {
+
+    color: white;
+
+    position: relative;
+
+    z-index: 2;
+
+    animation: aparecer 1.5s ease;
+
+}
+
+
+.pequeno {
+
+    text-transform: uppercase;
+
+    letter-spacing: 3px;
+
+    font-size: 12px;
+
+    margin-bottom: 20px;
+
+    opacity: .9;
+
+}
+
+
+.portada h1 {
+
+    font-size: clamp(55px, 10vw, 110px);
+
+    line-height: .9;
+
+    font-weight: 500;
+
+}
+
+
+.portada h1 span {
+
+    display: block;
+
+    font-family: "Great Vibes", cursive;
+
+    font-size: 1.25em;
+
+}
+
+
+.portada h2 {
+
+    color: white;
+
+    font-family: "Great Vibes", cursive;
+
+    font-size: clamp(55px, 9vw, 100px);
+
+    font-weight: 400;
+
+    margin-top: 10px;
+
+}
+
+
+.fecha {
+
+    margin: 25px 0 35px;
+
+    font-size: 14px;
+
+    letter-spacing: 1px;
+
+}
+
+
+.fecha span {
+
+    margin: 0 10px;
+
+}
+
+
+.boton {
+
+    display: inline-block;
+
+    text-decoration: none;
+
+    color: #c94e7c;
+
+    background: white;
+
+    padding: 15px 30px;
+
+    border-radius: 50px;
+
+    font-weight: 600;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,.15);
+
+    transition: .3s;
+
+}
+
+
+.boton:hover {
+
+    transform: translateY(-5px) scale(1.03);
+
+}
+
+
+.flecha {
+
+    position: absolute;
+
+    bottom: 20px;
+
+    color: white;
+
+    font-size: 30px;
+
+    animation: saltar 1.5s infinite;
+
+}
+
+
+/* =========================
+   SECCIONES
+========================= */
+
+.seccion {
+
+    max-width: 1100px;
+
+    margin: auto;
+
+    padding: 100px 6%;
+
+}
+
+
+.tarjeta {
+
+    background: rgba(255,255,255,.85);
+
+    border-radius: 30px;
+
+    padding: 70px 40px;
+
+    text-align: center;
+
+    box-shadow:
+        0 20px 60px rgba(150,50,85,.12);
+
+}
+
+
+.corazon-grande {
+
+    font-size: 55px;
+
+    color: #d95883;
+
+    animation: latido 1.5s infinite;
+
+}
+
+
+.tarjeta h2 {
+
+    color: #71354b;
+
+    font-size: 42px;
+
+    margin: 15px 0 25px;
+
+}
+
+
+.tarjeta p {
+
+    max-width: 700px;
+
+    margin: 12px auto;
+
+    line-height: 1.9;
+
+}
+
+
+.especial {
+
+    color: #d34e7d;
+
+    font-weight: 600;
+
+}
+
+
+/* =========================
+   CARTA
+========================= */
+
+.carta-seccion {
+
+    max-width: 900px;
+
+}
+
+
+.titulo-pequeno {
+
+    color: #d34e7d;
+
+    letter-spacing: 3px;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+}
+
+
+.carta-seccion > h2 {
+
+    font-size: 45px;
+
+    color: #71354b;
+
+    margin: 10px 0 30px;
+
+}
+
+
+.carta {
+
+    background: white;
+
+    padding: 60px;
+
+    border-radius: 30px;
+
+    box-shadow:
+        0 20px 60px rgba(150,50,85,.10);
+
+    line-height: 2;
+
+    font-size: 16px;
+
+}
+
+
+.carta p {
+
+    margin-bottom: 22px;
+
+}
+
+
+.frase {
+
+    text-align: center;
+
+    font-family: "Great Vibes", cursive;
+
+    font-size: 38px;
+
+    line-height: 1.5;
+
+    color: #d34e7d;
+
+    margin: 40px 0;
+
+}
+
+
+.te-amo {
+
+    text-align: center;
+
+    font-family: "Great Vibes", cursive;
+
+    color: #d34e7d;
+
+    font-size: 55px;
+
+    line-height: 1.3;
+
+    margin: 35px 0;
+
+}
+
+
+.firma {
+
+    text-align: right;
+
+    font-family: "Great Vibes", cursive;
+
+    color: #d34e7d;
+
+    font-size: 32px;
+
+}
+
+
+/* =========================
+   GALERÍA
+========================= */
+
+.recuerdos {
+
+    max-width: 1100px;
+
+}
+
+
+.recuerdos h2 {
+
+    color: #71354b;
+
+    font-size: 45px;
+
+    margin: 10px 0;
+
+}
+
+
+.descripcion {
+
+    margin-bottom: 35px;
+
+    color: #765765;
+
+}
+
+
+.galeria {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 25px;
+
+}
+
+
+.foto {
+
+    height: 350px;
+
+    background: #f5d9e3;
+
+    border-radius: 25px;
+
+    overflow: hidden;
+
+    position: relative;
+
+    box-shadow:
+        0 15px 40px rgba(130,40,70,.12);
+
+}
+
+
+.foto img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+
+}
+
+
+.sin-foto {
+
+    display: none;
+
+    position: absolute;
+
+    inset: 0;
+
+    align-items: center;
+
+    justify-content: center;
+
+    flex-direction: column;
+
+    font-size: 45px;
+
+    color: #c36c8a;
+
+}
+
+
+.sin-foto span {
+
+    font-size: 13px;
+
+    margin-top: 10px;
+
+}
+
+
+/* =========================
+   CONTADOR
+========================= */
+
+.contador-seccion {
+
+    max-width: 1000px;
+
+}
+
+
+.contador-tarjeta {
+
+    text-align: center;
+
+    padding: 65px 30px;
+
+    background: white;
+
+    border-radius: 30px;
+
+    box-shadow:
+        0 20px 60px rgba(150,50,85,.10);
+
+}
+
+
+.contador-tarjeta h2 {
+
+    color: #71354b;
+
+    font-size: 40px;
+
+    margin: 10px 0 30px;
+
+}
+
+
+.contador {
+
+    display: grid;
+
+    grid-template-columns: repeat(4,1fr);
+
+    gap: 15px;
+
+}
+
+
+.numero {
+
+    padding: 25px 10px;
+
+    background: #fff1f6;
+
+    border-radius: 20px;
+
+}
+
+
+.numero span {
+
+    display: block;
+
+    color: #d34e7d;
+
+    font-size: 50px;
+
+    font-weight: 700;
+
+}
+
+
+.numero small {
+
+    color: #81596a;
+
+}
+
+
+/* =========================
+   FINAL
+========================= */
+
+.final {
+
+    padding: 100px 20px;
+
+    text-align: center;
+
+    background:
+        linear-gradient(
+            135deg,
+            #fff0f5,
+            #ffd5e2
+        );
+
+}
+
+
+.final-contenido {
+
+    max-width: 800px;
+
+    margin: auto;
+
+}
+
+
+.corazon-final {
+
+    color: #d34e7d;
+
+    font-size: 60px;
+
+    animation: latido 1.5s infinite;
+
+}
+
+
+.final h2 {
+
+    font-family: "Great Vibes", cursive;
+
+    font-size: 90px;
+
+    font-weight: 400;
+
+    color: #d34e7d;
+
+}
+
+
+.final p {
+
+    font-size: 18px;
+
+    line-height: 1.8;
+
+}
+
+
+.infinito {
+
+    font-size: 80px;
+
+    color: #d34e7d;
+
+    margin: 20px;
+
+}
+
+
+.final h3 {
+
+    color: #8d5067;
+
+}
+
+
+.ultimo {
+
+    margin-top: 25px;
+
+    font-weight: 600;
+
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+
+    text-align: center;
+
+    padding: 25px;
+
+    background: #542536;
+
+    color: #f9dce6;
+
+    font-size: 13px;
+
+}
+
+
+/* =========================
+   CORAZONES
+========================= */
+
+.corazon-flotante {
+
+    position: fixed;
+
+    bottom: -30px;
+
+    z-index: 100;
+
+    pointer-events: none;
+
+    color: #e36b93;
+
+    animation: subir linear forwards;
+
+}
+
+
+/* =========================
+   ANIMACIONES
+========================= */
+
+@keyframes aparecer {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(30px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+
+}
+
+
+@keyframes saltar {
+
+    50% {
+
+        transform: translateY(10px);
+
+    }
+
+}
+
+
+@keyframes latido {
+
+    50% {
+
+        transform: scale(1.15);
+
+    }
+
+}
+
+
+@keyframes subir {
+
+    from {
+
+        transform:
+            translateY(0)
+            rotate(0deg);
+
+        opacity: .8;
+
+    }
+
+    to {
+
+        transform:
+            translateY(-110vh)
+            rotate(360deg);
+
+        opacity: 0;
+
+    }
+
+}
+
+
+/* =========================
+   CELULAR
+========================= */
+
+@media (max-width: 650px) {
+
+    .seccion {
+
+        padding: 70px 5%;
+
+    }
+
+
+    .portada h1 {
+
+        font-size: 55px;
+
+    }
+
+
+    .portada h2 {
+
+        font-size: 65px;
+
+    }
+
+
+    .carta {
+
+        padding: 35px 25px;
+
+        font-size: 14px;
+
+    }
+
+
+    .frase {
+
+        font-size: 30px;
+
+    }
+
+
+    .te-amo {
+
+        font-size: 42px;
+
+    }
+
+
+    .galeria {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .foto {
+
+        height: 300px;
+
+    }
+
+
+    .contador {
+
+        grid-template-columns: repeat(2,1fr);
+
+    }
+
+
+    .numero span {
+
+        font-size: 40px;
+
+    }
+
+
+    .final h2 {
+
+        font-size: 65px;
+
+    }
+
+}
